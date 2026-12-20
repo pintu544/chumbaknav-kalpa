@@ -1,5 +1,7 @@
 # ChumbakNav
 
+**Live demo:** https://chumbaknav-kalpa.vercel.app
+
 ChumbakNav is a **declared pre-kickoff preparation prototype** for exploring GPS-denied magnetic-anomaly navigation. It uses a seeded synthetic heuristic anomaly field with inverse-square-like falloff, a generated trajectory, a dead-reckoning baseline with configurable synthetic drift, Gaussian magnetic observation noise, and a particle filter. Both methods are given the known true start position. The dashboard also includes clean, jammed, and spoofed synthetic GPS error scenarios. This is a synthetic GPS error model only; it does not simulate RF jamming or spoofing. The magnetic filter never consumes GPS, so its estimate is unchanged by the GPS scenario. When jammed, no GPS position is produced after onset; the dashed track coasts on dead reckoning from the last fix using the same synthetic drift setting as the dead-reckoning baseline. The dashboard includes a particle-spread-over-time chart. The canvas and metrics are illustrative only; they do not establish real-world position accuracy.
 
 ## Run locally
